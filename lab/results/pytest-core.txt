@@ -1,0 +1,20 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\pc\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\pc\source\repos\K5-L3L4-Track2-DAY18-VuNgocTung-2A202604106-Data-Pipelines
+configfile: lab\config\pytest.ini
+plugins: anyio-4.16.0
+collecting ... collected 10 items
+
+lab/tests/autograder/test_lab.py::test_m1_batch_misses_hard_delete_and_intermediate_state PASSED [ 10%]
+lab/tests/autograder/test_lab.py::test_m1_cdc_captures_delete_tombstone_and_intermediate_hops PASSED [ 20%]
+lab/tests/autograder/test_lab.py::test_m2_outbox_atomic_commit_writes_both_tables PASSED [ 30%]
+lab/tests/autograder/test_lab.py::test_m2_outbox_rolls_back_both_on_failure_preventing_dual_write PASSED [ 40%]
+lab/tests/autograder/test_lab.py::test_m2_outbox_router_keys_by_aggregateid_for_partition_ordering PASSED [ 50%]
+lab/tests/autograder/test_lab.py::test_m3_crash_and_replay_merge_sink_matches_golden_checksum PASSED [ 60%]
+lab/tests/autograder/test_lab.py::test_m3_crash_and_replay_detects_append_sink_corruption PASSED [ 70%]
+lab/tests/autograder/test_lab.py::test_m4_slot_hygiene_alerts_on_wal_growth_and_recovers PASSED [ 80%]
+lab/tests/autograder/test_lab.py::test_m5_schema_backward_accepts_additive_column_with_default PASSED [ 90%]
+lab/tests/autograder/test_lab.py::test_m5_schema_backward_rejects_required_column_without_default_and_type_change PASSED [100%]
+
+============================= 10 passed in 0.06s ==============================

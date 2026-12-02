@@ -1,0 +1,28 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\pc\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\pc\source\repos\K5-L3L4-Track2-DAY18-VuNgocTung-2A202604106-Data-Pipelines
+configfile: lab\config\pytest.ini
+plugins: anyio-4.16.0
+collecting ... collected 18 items
+
+lab/tests/test_edge_cases.py::test_merge_sink_guards_against_stale_lsn_overwrite PASSED [  5%]
+lab/tests/test_edge_cases.py::test_tombstone_only_batch_does_not_crash_consumer PASSED [ 11%]
+lab/tests/test_edge_cases.py::test_multiple_crashes_still_match_golden_checksum PASSED [ 16%]
+lab/tests/test_edge_cases.py::test_delete_watermark_blocks_stale_and_equal_lsn_resurrection PASSED [ 22%]
+lab/tests/test_edge_cases.py::test_append_control_isolates_replayed_rows PASSED [ 27%]
+lab/tests/test_frozen.py::test_release_frozen_manifest_matches PASSED    [ 33%]
+lab/tests/test_frozen.py::test_changed_protected_file_is_detected[lab/tests/conftest.py] PASSED [ 38%]
+lab/tests/test_frozen.py::test_changed_protected_file_is_detected[lab/tests/autograder/test_lab.py] PASSED [ 44%]
+lab/tests/test_frozen.py::test_changed_protected_file_is_detected[lab/tools/check_frozen.py] PASSED [ 50%]
+lab/tests/test_frozen.py::test_changed_protected_file_is_detected[docs/guide/index.html] PASSED [ 55%]
+lab/tests/test_frozen.py::test_missing_protected_file_is_detected PASSED [ 61%]
+lab/tests/test_frozen.py::test_learner_code_report_and_results_remain_editable PASSED [ 66%]
+lab/tests/test_frozen.py::test_invalid_manifest_is_rejected[missing] PASSED [ 72%]
+lab/tests/test_frozen.py::test_invalid_manifest_is_rejected[malformed] PASSED [ 77%]
+lab/tests/test_frozen.py::test_invalid_manifest_is_rejected[duplicate] PASSED [ 83%]
+lab/tests/test_frozen.py::test_invalid_manifest_is_rejected[unsafe] PASSED [ 88%]
+lab/tests/test_frozen.py::test_invalid_manifest_is_rejected[omitted] PASSED [ 94%]
+lab/tests/test_frozen.py::test_pytest_stops_before_collection_on_changed_engine PASSED [100%]
+
+============================= 18 passed in 1.98s ==============================
